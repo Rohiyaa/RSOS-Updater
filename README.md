@@ -41,7 +41,7 @@
 ## Key Features
 
 - **Dynamic Application Directory**
-  - Fetches and parses the remote [`app.json`](https://github.com/RohitSingh-04/rsos-onclite-components/blob/main/RSOS-System-App-Directory/app.json) without hardcoded app entries.
+  - Fetches and parses the remote [`app.json`](https://github.com/Rohiyaa/rsos-onclite-components/blob/main/RSOS-System-App-Directory/app.json) without hardcoded app entries.
   - Supports search by app name, package name, description, or category, plus dynamic filter chips (`All`, `Updates`, `System`, `User`, and JSON categories) and pull-to-refresh.
   - Retains the last valid cached directory when offline.
 
@@ -79,8 +79,8 @@ The directory parser (`DirectoryParser`) requires `app_name`, `package_name`, an
     "category": "General",
     "is_system": false,
     "release_date": "02/12/2026",
-    "icon_url": "https://raw.githubusercontent.com/RohitSingh-04/RSOS-Updater/main/app/src/main/ic_launcher-playstore.png",
-    "url": "https://github.com/RohitSingh-04/RSOS-Updater/releases/download/v1.0.1/RSOS-Updater.apk"
+    "icon_url": "https://raw.githubusercontent.com/Rohiyaa/RSOS-Updater/main/app/src/main/ic_launcher-playstore.png",
+    "url": "https://github.com/Rohiyaa/RSOS-Updater/releases/download/v1.0.1/RSOS-Updater.apk"
   }
 ]
 ```

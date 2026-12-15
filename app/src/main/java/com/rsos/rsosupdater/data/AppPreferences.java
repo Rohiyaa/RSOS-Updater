@@ -15,7 +15,7 @@ import java.nio.charset.StandardCharsets;
 
 public class AppPreferences {
     public static final String DIRECTORY_URL =
-            "https://raw.githubusercontent.com/RohitSingh-04/rsos-onclite-components/main/RSOS-System-App-Directory/app.json";
+            "https://raw.githubusercontent.com/Rohiyaa/rsos-onclite-components/main/RSOS-System-App-Directory/app.json";
     public static final long AUTO_CHECK_INTERVAL_DAYS = 20L;
 
     private static final String PREFS_NAME = "rsos_updater_prefs";
